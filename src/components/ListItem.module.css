@@ -1,0 +1,21 @@
+.ItemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kgItem {
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.buttons {
+  background-color: darkorange;
+  padding: 4px 10px;
+  font-size: 14px;
+  border-radius: 2px;
+  border: px solid black;
+
+}
+
+

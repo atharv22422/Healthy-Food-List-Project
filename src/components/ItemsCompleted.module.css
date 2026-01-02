@@ -1,0 +1,32 @@
+.completed {
+  margin: 3px;
+  list-style: none; 
+}
+
+.kgItem {
+
+  font-size: 20px;
+  font-weight: 650;
+  
+}
+.ItemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;            /* remove bullet */
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #e0ffe0;
+}
+
+.completedLabel {
+  background-color: #4caf50;   /* green label */
+  color: white;
+  padding:7px;
+  font-size: 14px;
+  border-radius: 2px;
+  font-weight: 600;
+  width: 85px;
+ height: 35px;
+}

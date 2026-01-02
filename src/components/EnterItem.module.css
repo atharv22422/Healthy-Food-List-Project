@@ -1,0 +1,25 @@
+.display  {
+
+  margin: 10px 10px 10px 0px;
+  width: 100%;
+  
+
+}
+
+.buttons {
+  background-color: darkorange;
+  padding: 4px 10px;
+  font-size: 14px;
+  border-radius: 2px;
+  border: 2px solid black;
+  float:right;
+  width: 75px;
+
+}
+.displayContainer {
+
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px 8px 16px ;
+}
